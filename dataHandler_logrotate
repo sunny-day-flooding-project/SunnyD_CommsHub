@@ -1,15 +1,17 @@
-/home/pi/data/logs/*.log
+/home/pi/data/logs/alert.log
+/home/pi/data/logs/dataHandler.log
+/home/pi/data/logs/images2api.log
+/home/pi/data/logs/pisleep.log
+/home/pi/data/logs/power.log
 {
-	su pi pi
-	rotate 52
-	weekly
-	missingok
-	notifempty
-	delaycompress
-	compress
-	copytruncate
-	
-	!/home/pi/data/logs/ble-serial.log
+    su pi pi
+    rotate 52
+    weekly
+    missingok
+    notifempty
+    delaycompress
+    compress
+    copytruncate
 }
 
 /home/pi/data/logs/ble-serial.log {
